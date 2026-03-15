@@ -1,0 +1,28 @@
+# --- Compiled Files ---
+*.class
+*.log
+*.jar
+*.war
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+gen/
+
+# --- Build Tools ---
+# If you eventually use Maven or Gradle
+target/
+build/
+.gradle/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Project Specific ---
+# Ignore the data file if it's huge, keep it if it's small/required
+movies/*.dat
+# config.properties  # Uncomment this if you want to keep local configs private
