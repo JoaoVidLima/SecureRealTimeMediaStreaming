@@ -1,0 +1,9 @@
+# Algorithms supported: AES/GCM/NoPadding; AES/CBC/PKCS5Padding; ChaCha20-Poly1305; DPRG-XOR
+# Change Algorithm to use bellow:
+ALGORITHM: DPRG-XOR
+
+# Change the 256 bits key for AES-256 to use bellow:
+SYMMETRIC_KEY: 6nBy7S4/mXmXv6z8f8z9j0k1l2m3n4o5p6q7r8s9t0u=
+
+# Change XOR seed
+XOR_SEED: 123456789
